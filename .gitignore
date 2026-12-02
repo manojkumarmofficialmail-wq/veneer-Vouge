@@ -9,3 +9,6 @@ website/data/*.sqlite*
 Thumbs.db
 .DS_Store
 .vscode/
+
+# Business documents
+Quotation*.pdf
