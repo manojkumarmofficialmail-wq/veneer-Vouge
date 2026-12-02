@@ -1,0 +1,11 @@
+# Client's private documents (Udyam certificate contains PAN & bank details) and raw photos
+PDF/
+JPG/
+# Portable PHP runtime (download separately, see README)
+tools/php/
+# Local database with orders / test data
+website/data/*.sqlite*
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
